@@ -3,7 +3,10 @@ import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 import { PDFDocument, degrees } from 'pdf-lib';
 import type { PageItem, SourceDocument } from '../types/pdf';
 
-pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
+pdfjsLib.GlobalWorkerOptions.workerSrc =
+  typeof window !== 'undefined'
+    ? new URL(pdfWorkerUrl, window.location.href).href
+    : pdfWorkerUrl;
 
 const pdfProxyCache = new Map<
   string,
