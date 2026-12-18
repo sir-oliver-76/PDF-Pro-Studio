@@ -1,0 +1,6 @@
+{
+  "name": "PDF Pro Studio",
+  "description": "100% offline-fähiger PDF-Reader, Seiten-Organisator und Dokumenten-Scanner für iPhone und Desktop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
